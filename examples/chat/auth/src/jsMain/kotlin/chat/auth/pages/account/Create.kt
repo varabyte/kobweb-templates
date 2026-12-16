@@ -9,9 +9,9 @@ import chat.core.components.sections.CenteredColumnContent
 import chat.core.components.widgets.TextButton
 import chat.core.components.widgets.TitledTextInput
 import chat.core.styles.ErrorTextStyle
-import com.varabyte.kobweb.browser.api
+import com.varabyte.kobweb.api.api
+import com.varabyte.kobweb.api.post
 import com.varabyte.kobweb.browser.http.bodyAs
-import com.varabyte.kobweb.browser.post
 import com.varabyte.kobweb.compose.dom.ref
 import com.varabyte.kobweb.core.Page
 import com.varabyte.kobweb.core.PageContext
