@@ -3,7 +3,7 @@ package todo.pages
 import androidx.compose.runtime.*
 import androidx.compose.runtime.snapshots.Snapshot
 import androidx.compose.runtime.snapshots.SnapshotStateList
-import com.varabyte.kobweb.browser.api
+import com.varabyte.kobweb.api.api
 import com.varabyte.kobweb.browser.http.bodyAsBytes
 import com.varabyte.kobweb.compose.css.FontWeight
 import com.varabyte.kobweb.compose.css.TextAlign
@@ -98,7 +98,7 @@ fun HomePage() {
                 TodoForm("Type a TODO and press ENTER", loadingCount > 0) { todo ->
                     coroutineScope.launch {
                         loadingCount++
-                        window.api.post("add?owner=$id&todo=$todo")
+                        val _ = window.api.post("add?owner=$id&todo=$todo")
                         loadAndReplaceTodos(id, todos)
                         loadingCount--
                     }
@@ -109,7 +109,7 @@ fun HomePage() {
                         coroutineScope.launch {
                             loadingCount++
                             todos.removeAt(i)
-                            window.api.post("remove?owner=$id&todo=${todo.id}")
+                            val _ = window.api.post("remove?owner=$id&todo=${todo.id}")
                             loadAndReplaceTodos(id, todos)
                             loadingCount--
                         }
