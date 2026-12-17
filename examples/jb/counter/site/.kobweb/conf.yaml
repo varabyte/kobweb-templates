@@ -5,9 +5,9 @@ server:
   files:
     dev:
       contentRoot: "build/processedResources/js/main/public"
-      script: "build/kotlin-webpack/js/developmentExecutable/counter.js"
+      script: "build/kobweb/bundle/dev/counter.js"
     prod:
-      script: "build/kotlin-webpack/js/productionExecutable/counter.js"
+      script: "build/kobweb/bundle/prod/counter.js"
       siteRoot: ".kobweb/site"
 
   port: 8080
