@@ -5,10 +5,10 @@ server:
   files:
     dev:
       contentRoot: "build/processedResources/js/main/public"
-      script: "build/kotlin-webpack/js/developmentExecutable/todo.js"
+      script: "build/kobweb/bundle/dev/todo.js"
       api: "build/libs/todo.jar"
     prod:
-      script: "build/kotlin-webpack/js/productionExecutable/todo.js"
+      script: "build/kobweb/bundle/prod/todo.js"
       siteRoot: ".kobweb/site"
 
   port: 8080

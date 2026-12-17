@@ -5,10 +5,10 @@ server:
   files:
     dev:
       contentRoot: "build/processedResources/js/main/public"
-      script: "build/kotlin-webpack/js/developmentExecutable/${projectName}.js"
+      script: "build/kobweb/bundle/dev/${projectName}.js"
       api: "build/libs/${projectName}.jar"
     prod:
-      script: "build/kotlin-webpack/js/productionExecutable/${projectName}.js"
+      script: "build/kobweb/bundle/prod/${projectName}.js"
       siteRoot: ".kobweb/site"
 
   port: 8080
